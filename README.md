@@ -58,13 +58,13 @@ proot-distro login ubuntu
 ## Download installer
 
 ```bash
-curl -LO https://raw.githubusercontent.com/YOUR_USERNAME/REPOSITORY/main/install_asterisk_proot.sh
+curl -LO https://github.com/jihaz369/AsteriskVoip.git
 ```
 
 or
 
 ```bash
-wget https://raw.githubusercontent.com/YOUR_USERNAME/REPOSITORY/main/install_asterisk_proot.sh
+wget https://github.com/jihaz369/AsteriskVoip.git
 ```
 
 ---
