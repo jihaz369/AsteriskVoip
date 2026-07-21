@@ -1,49 +1,4 @@
 
-Nouvelle discussion
-Plugins
-Tâches planifiées
-
-Réduire
-Kimi Work
-Kimi Code
-
-Kimi Claw
-
-Discussions
-Toutes les discussions
-GitHub 说明文档
-
-Context HTML README
-
-Full Readme
-
-Flutter APK功能缺失
-
-Modem WAV Encoder/Decoder
-
-Flutter Modem WAV Encoder
-
-Flutter CI Build for Ham Radio
-
-Flutter APK CI Build
-
-Flutter CI for Encrypted Radio
-
-Modular HoloRadio Project Structure
-
-Request Full Project Files
-
-Asterisk Installer Script
-
-Flutter File Generation
-
-HoloModem File System Build
-
-Android APK Build Script
-
-
-Invite to Earn
-Up to 1-year K3 Credits
 
 GitHub 说明文档
 Create a bash script to install asterisk and modified 3 (​pjsip.conf extensions.conf, voicemail.conf  ,​essential files for first setup, ask before number of nodes ,then ask about username password to set for each nodes ,see if asterisk use pjsip.conf or sip.conf before modification files ,using proot-distro Ubuntu, reusable bash script to start with asterisk
